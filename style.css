@@ -1,0 +1,544 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --paper: #e8e1d5;
+  --ink: #171514;
+  --red: #d22034;
+  --yellow: #face52;
+  --blue: #3a5eab;
+  --purple: #723c97;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: hidden;
+  background: var(--paper);
+  position: relative;
+}
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back {
+  position: absolute;
+  z-index: 5;
+  top: 9px;
+  left: 31px;
+
+  color: #292723;
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 38px;
+  font-weight: 200;
+  line-height: 1;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  width: 100%;
+  height: clamp(300px, 55vw, 420px);
+
+  position: relative;
+  overflow: hidden;
+
+  background: var(--paper);
+
+  clip-path: circle(
+    320vw at 50% calc(100% - 320vw)
+  );
+}
+
+/* Soft beige gradient overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 140px;
+
+  z-index: 2;
+  pointer-events: none;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(232, 225, 213, 0.95) 0%,
+    rgba(232, 225, 213, 0.75) 25%,
+    rgba(232, 225, 213, 0.35) 65%,
+    rgba(232, 225, 213, 0) 100%
+  );
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Project 1 hero img position */
+.project1-img {
+    object-position: center top;
+}
+
+/* Project 2 hero img position */
+.project2-img {
+    object-position: center 40%;
+}
+
+/* Project 3 hero img position */
+.project3-img {
+    object-position: center 15%;
+}
+
+/* Project 4 hero img position */
+.project4-img {
+    object-position: center center;
+}
+
+/*Introduction */
+
+.intro {
+  text-align: center;
+  padding: 27px 22px 0;
+}
+
+.category {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.intro h1 {
+  margin: 0;
+  font-family:"Instrument Serif", serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(55px, 15vw, 200px);
+  letter-spacing: 2px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.description {
+  max-width: 900px;
+  margin: 8px auto 0;
+  color: #393633;
+  font-size: clamp(10px, 5vw, 20px);
+  line-height: 1.35;
+}
+
+/* Process Section */
+
+.process {
+  padding: 63px 4.5% 60px;
+}
+
+.process h2 {
+  margin: 0 0 10px 10px;
+  font-family:"Instrument Serif", serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(42px, 7vw, 58px);
+  line-height: 1;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.72fr 1.12fr;
+  align-items: start;
+  gap: 12px;
+}
+
+.process-grid img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+
+  border-radius: 17px;
+  background: white;
+}
+
+.process-one {
+  aspect-ratio: 0.72;
+}
+
+.process-middle {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.process-middle img:first-child {
+  aspect-ratio: 1.08;
+}
+
+.process-middle .middle-lower {
+  aspect-ratio: 1;
+}
+
+.process-three {
+  aspect-ratio: 0.8;
+}
+
+
+/* project 3 process grid */
+
+.project3-process {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    gap: 18px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+.project3-process img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 0.72;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+/* PROJECT 5 - PROCESS GRID */
+
+.project5-process {
+    display: grid;
+    grid-template-columns: 0.8fr 2fr;
+    gap: 18px;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.project5-process img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+/* Outcomes */
+
+.identity {
+  --curve-radius: 250vw;
+
+  position: relative;
+
+  margin-top: 100px;
+  padding: 112px 4.5% 24px;
+
+  background: #1e1d1d;
+  color: white;
+
+  /* Match the circular curvature of the hero */
+  clip-path: circle(
+    var(--curve-radius)
+    at 50% var(--curve-radius)
+  );
+}
+
+.identity-inner {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+/* Logo variations */
+
+/* Logo variations */
+.logo-pair {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.98;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+
+/* COLOUR PALETTE */
+
+.palette {
+    display: flex;
+    width: 100%;
+    height: 65px;
+
+    margin: 20px 0;
+    padding: 0;
+
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.color-block {
+    flex: 1;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: clamp(11px, 0.8vw, 15px);
+    font-weight: 500;
+
+    color: #171514;
+}
+
+.purple {
+    background-color: #723C97;
+}
+
+.blue {
+    background-color: #3A5EAB;
+}
+
+.red {
+    background-color: #D22034;
+}
+
+.yellow {
+    background-color: #FACE52;
+}
+
+/* Individual colour blocks */
+.palette > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(11px, 0.8vw, 15px);
+  color: #171514;
+}
+
+/* Brand colours */
+.palette > div:nth-child(1) {
+  background-color: #723C97;
+}
+
+.palette > div:nth-child(2) {
+  background-color: #3A5EAB;
+}
+
+.palette > div:nth-child(3) {
+  background-color: #D22034;
+}
+
+.palette > div:nth-child(4) {
+  background-color: #FACE52;
+}
+
+
+/* Brand patterns */
+.patterns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: clamp(10px, 1.2vw, 18px);
+  margin-bottom: clamp(15px, 1.5vw, 22px);
+}
+
+.patterns img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.18;
+  object-fit: cover;
+  border-radius: clamp(12px, 1.2vw, 20px);
+}
+
+
+/* Brand applications */
+.applications {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: clamp(12px, 1.2vw, 18px);
+}
+
+.applications img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.45;
+  object-fit: cover;
+  border-radius: clamp(12px, 1.2vw, 20px);
+}
+
+/* PROJECT 2 ONLY */
+.project2-page .patterns {
+    margin-top: 20px;
+}
+
+/* PROJECT 3 OUTCOME GRID */
+.project3-outcome {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+/* LEFT COLUMN */
+.outcome-left {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+.outcome-left img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.45;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+/* RIGHT COLUMN */
+.outcome-right {
+    min-width: 0;
+}
+
+.outcome-right img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+/* PROJECT 4 - OUTCOME GRID */
+
+.project4-outcome {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+.project4-outcome img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.45;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+}
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 4.5% 13px;
+  background: #1e1d1d;
+  color: #d9d1c5;
+  border-top: 1px solid #8c877f;
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-size: 12px;
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+footer .next {
+  margin-left: auto;
+}
+
+footer .next span {
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  vertical-align: -4px;
+  margin-left: 4px;
+}
+
+
+/* =========================
+   DESKTOP RESPONSIVE
+========================= */
+
+@media (min-width: 900px) {
+
+  .identity {
+    padding-left: 6%;
+    padding-right: 6%;
+    padding-top: 150px;
+  }
+
+  .identity-inner {
+    max-width: 1400px;
+  }
+
+  .patterns {
+    gap: 18px;
+  }
+
+  .applications {
+    gap: 18px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 560px) {
+
+  .identity {
+    padding-left: 4.5%;
+    padding-right: 4.5%;
+  }
+
+  .identity-inner {
+    max-width: 100%;
+  }
+
+  .patterns {
+    gap: 8px;
+  }
+
+  .applications {
+    gap: 10px;
+  }
+
+}
